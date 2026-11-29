@@ -6,12 +6,55 @@
         
     </head>
     <body>
-        <h1>Welcome to My First Website!</h1>
+        <nav>
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+        <h1>Welcome to My Portfolio</h1>
         <h2>About Me</h2>
-        <p>Hello! My name is Vaishnavi Rai, and I am a web developer. </p>
+        <button onclick="showMore()">know More</button>
+        <div id="more" style="display:none;">
+            <p>I am a passionate web developer with experience in building responsive and user-friendly websites. I enjoy learning new technologies and improving my skills.</p>
+        </p>
+            <p>Hello! My name is Vaishnavi Rai, and I am a web developer. </p>
+        </div>
+        <button onclick="alert('Thank you for visiting my portfolio!')">Click Me</button>
         <h2>My Skills</h2>
+        <p>Here are some of the technologies I am proficient in:</p>
         <ul>
             <li>HTML</li>
             <li>CSS</li>
             <li>JavaScript</li>
-        </p>
+            <li>C++</li>
+            <li>Python</li>
+        </ul>
+            <section>
+                <section id="education">
+                <h2>My education</h2>
+                <p>B.Tech in Information Technology - KIET</p>
+                <h2>My projects</h2>
+                <div class="project">
+                    <h3>Project 1: Portfolio Website</h3>
+                    <p>This is a personal portfolio website that showcases my skills and projects.</p>
+            </div>
+            <div class="project">
+                <h3>Project 2: Calculator</h3>
+                <p>This is a simple calculator application built with JavaScript.</p>
+            </div>
+            <div class="project">
+                <h3>Project 3: Student Registration Form</h3>
+                <p>This is a student registration form application built with HTML, CSS, and JavaScript.</p>
+            </div>
+            <section id="contact">
+                <h2>Contact Me</h2>
+                <p>Feel free to reach out to me at vaishnavi.rai@example.com</p>
+                <textarea placeholder="Your message"></textarea>
+                <button type="submit">Send</button>
+            </form>
+            <p id="result"></p>
+            </section>
